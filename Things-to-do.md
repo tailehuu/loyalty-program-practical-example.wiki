@@ -1,4 +1,4 @@
-# Things TODO
+# Things to do
 
 ## Users
 
