@@ -1,5 +1,3 @@
-# Things to do
-
 ## Users
 
 - Create user
