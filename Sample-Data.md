@@ -1,6 +1,4 @@
-# Sample Data
-
-**users**
+## users
 
 | id  | name  | dob        | point | currency | created_at          | updated_at          |
 |-----|-------|------------|-------|----------|---------------------|---------------------|
@@ -8,21 +6,21 @@
 | 2   | Wendy | 2015-02-05 | 0     | USD      | 2022-09-11 00:00:00 | 2022-09-11 00:00:00 |
 | 3   | Jacky |            | 0     | USD      | 2022-09-11 00:00:00 | 2022-09-11 00:00:00 |
 
-**transactions**
+## transactions
 
 | id  | user_id | amount | currency | transaction_type | status    | note       | created_at          | updated_at          |
 |-----|---------|--------|----------|------------------|-----------|------------|---------------------|---------------------|
 | 1   | 1       | 100    | USD      | BUY              | processed | Buy a cake | 2022-10-01 00:00:00 | 2022-10-01 00:00:00 |
 | 2   | 1       | 50     | EUR      | BUY              | processed | Buy a book | 2022-10-02 00:00:00 | 2022-10-02 00:00:00 |
 
-**points**
+## points
 
 | id  | user_id | point | note                                  | created_at          | updated_at          |
 |-----|---------|-------|---------------------------------------|---------------------|---------------------|
 | 1   | 1       | 10    | Earn 10 points when buy a cake        | 2022-10-01 00:00:30 | 2022-10-01 00:00:30 |
 | 2   | 1       | 20    | Earn 20 points when buy a book in EUR | 2022-10-02 00:00:30 | 2022-10-02 00:00:30 |
 
-**rewards**
+## rewards
 
 | id  | name                            | created_at          | updated_at          |
 |-----|---------------------------------|---------------------|---------------------|
@@ -31,7 +29,7 @@
 | 3   | Free Movie Ticket Reward        | 2022-09-11 00:00:00 | 2022-09-11 00:00:00 |
 | 4   | 4x Airport Lounge Access Reward | 2022-09-11 00:00:00 | 2022-09-11 00:00:00 |
 
-**user_rewards**
+## user_rewards
 
 | id  | user_id | reward_id | status  | created_at          | updated_at          |
 |-----|---------|-----------|---------|---------------------|---------------------|
