@@ -1,5 +1,3 @@
-## Schema
-
 **users**
 
 | attribute  | type     | required | note                                             |
@@ -59,7 +57,3 @@ This table is intent to save user's point history
 | status     | string   | YES      | pending, completed |
 | created_at | datetime | YES      |
 | updated_at | datetime | YES      |
-
-## Diagram
-
-TBD
